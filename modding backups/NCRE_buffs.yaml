@@ -1,0 +1,24 @@
+BaseStats.NCRE_BondTier1StaminaModifier:
+  $type: gamedataConstantStatModifier_Record
+  modifierType: Additive
+  statType: BaseStats.StaminaRegenRate
+  value: 0.15
+
+BaseGameplayLogicPackages.NCRE_BondTier1Package:
+  $type: gamedataGameplayLogicPackage_Record
+  stats:
+  - BaseStats.NCRE_BondTier1StaminaModifier
+
+BaseStatusEffect.NCRE_BondTier1Buff:
+  $type: gamedataStatusEffect_Record
+  packages:
+  - BaseGameplayLogicPackages.NCRE_BondTier1Package
+
+BaseStatusEffect.NCRE_BondTier1Buff_Visual:
+  $type: gamedataStatusEffect_Record
+  duration: BaseStats.InfiniteDuration
+  gameplayTags:
+  - Buff
+  packages:
+  - BaseGameplayLogicPackages.NCRE_BondTier1Package
+  statusEffectType: BaseStatusEffectTypes.Misc
