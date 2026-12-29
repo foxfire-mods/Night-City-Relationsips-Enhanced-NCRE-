@@ -52,6 +52,7 @@ please be patient with me since this is the first ever mod i'm making and using 
 [ ] Milestone 14: Core Mod Integration and Testing (v1.0 QA + v1.1 addon prep) — Full playthrough stress test across save/load cycles.
 
 
+
 **Expansion Phase: Fixers, Rippers & Endgame Romance (v1.0 Addons / v1.1)**
 
 [ ] Milestone 15: Fixer and Ripperdoc Reputation Bars (Gig & cyberware hooks) — Per-person reputation/respect meters alongside affinity.
@@ -61,6 +62,7 @@ please be patient with me since this is the first ever mod i'm making and using 
 [ ] Milestone 17: Dual Friendship and Trust Bars (v1.1) — Refactoring single-stat affinity into -100 to 100 Friendship + Trust and a 100–150 polyamory meter.
 
 [ ] Milestone 18: Fixer and Ripperdoc Reputation Bars (Visual HUD) (v1.1) — Expanding Milestones 15–16 with visual HUD meters.
+
 
 **Ending Letters & Achievements (v1.2–v1.3)**
 
