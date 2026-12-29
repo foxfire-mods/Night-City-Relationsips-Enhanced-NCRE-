@@ -1,4 +1,4 @@
-# Night-City-Relationsips-Enhanced-NCRE-
+# Night-City-Relationsips-Enhanced-NCRE
 a night city relationships mod for cyberpunk to expand upon current and new relationships
 
 this mod as of the moment is purely WIP and milestone plan will be posted under here, the plan for this mod is to rework the relationship system in cyberpunk2077 and make it more based off of BG3 system in a way with reputation and other things that make it more fun! 
